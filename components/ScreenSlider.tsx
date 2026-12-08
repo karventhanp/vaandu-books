@@ -133,7 +133,7 @@ export default function ScreenSlider() {
       </div>
 
       {/* Dots */}
-      <div className="absolute bottom-4 sm:bottom-11 left-1/2 -translate-x-1/2 flex gap-2 z-10">
+      <div className="absolute bottom-5 sm:bottom-11 left-1/2 -translate-x-1/2 flex gap-2 z-10">
         {slides.map((_, i) => (
           <button
             key={i}
