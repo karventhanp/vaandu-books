@@ -10,6 +10,7 @@ type Book = {
   pages: number;
   language: string;
   age: string;
+  gallery?: string[];
   comingSoon?: boolean;
 };
 

@@ -1,15 +1,33 @@
 import Image from "next/image";
 
-// Products in the moving strip. Put the images in public/assets/.
 const items = [
+  // Rose
   { src: "/assets/rose-calendar.png", name: "2027 Rose Calendar" },
-  { src: "/assets/rose-badge-1.jpg", name: "Rose Badge" },
+  { src: "/assets/selvi-rose.jpg", name: "Selvi Badge" },
+  { src: "/assets/kumaran-rose.jpg", name: "Kumaran Badge" },
+  { src: "/assets/mani-rose.jpg", name: "Mani Badge" },
+  { src: "/assets/ishu-rose.jpg", name: "Ishu Badge" },
+
+  // Yellow
   { src: "/assets/yellow-calendar.png", name: "2027 Yellow Calendar" },
-  { src: "/assets/yellow-badge.jpg", name: "Yellow Badge" },
+  { src: "/assets/selvi-yellow.jpg", name: "Selvi Badge" },
+  { src: "/assets/kumaran-yellow.jpg", name: "Kumaran Badge" },
+  { src: "/assets/mani-yellow.jpg", name: "Mani Badge" },
+  { src: "/assets/ishu-yellow.jpg", name: "Ishu Badge" },
+
+  // Green
   { src: "/assets/green-calendar.png", name: "2027 Green Calendar" },
-  { src: "/assets/green-badge.jpg", name: "Green Badge" },
+  { src: "/assets/selvi-green.jpg", name: "Selvi Badge" },
+  { src: "/assets/kumaran-green.jpg", name: "Kumaran Badge" },
+  { src: "/assets/mani-green.jpg", name: "Mani Badge" },
+  { src: "/assets/ishu-green.jpg", name: "Ishu Badge" },
+
+  // Blue
   { src: "/assets/blue-calendar.png", name: "2027 Blue Calendar" },
-  { src: "/assets/blue-badge.jpg", name: "Blue Badge" },
+  { src: "/assets/selvi-blue.jpg", name: "Selvi Badge" },
+  { src: "/assets/kumaran-blue.jpg", name: "Kumaran Badge" },
+  { src: "/assets/mani-blue.jpg", name: "Mani Badge" },
+  { src: "/assets/ishu-blue.jpg", name: "Ishu Badge" },
 ];
 
 // Marquee: the list is shown twice so the loop has no gap.
@@ -27,7 +45,7 @@ export default function ShowcaseSlider() {
               aria-hidden={i >= items.length}
               className="shrink-0 w-36 sm:w-44 md:w-52 mx-2 sm:mx-3 flex flex-col items-center"
             >
-              <div className="relative w-full aspect-square rounded-xl border-2 border-black bg-white overflow-hidden hover:-translate-y-1 transition-transform">
+              <div className="relative w-full aspect-square rounded-xl bg-white overflow-hidden hover:-translate-y-1 transition-transform">
                 <Image
                   src={item.src}
                   alt={i < items.length ? item.name : ""}

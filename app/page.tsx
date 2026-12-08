@@ -7,25 +7,80 @@ import theaterScreen from "../public/assets/theater-screen.jpg";
 import ProductCarousel from "@/components/ProductCarousel";
 import OrderBar from "@/components/OrderBar";
 import ShowcaseSlider from "@/components/ShowcaseSlider";
+import TrustBadges from "@/components/TrustBadges";
 
 export default function HomePage() {
   const books = [
-    { title: "Kuttich Selvi", image: "kuttichselvi.jpg", price: 200, pages: 40, language: "Tamil & English", age: "6+" },
-    { title: "Kuttich Selviyin Kanavu", image: "kuttichselvi-kanavu.jpg", price: 200, pages: 40, language: "Tamil & English", age: "6+" },
-    { title: "Muthu mama katruthantha ragasiyam", image: "muthumama.jpg", price: 250, pages: 52, language: "Tamil & English", age: "6+" },
+    {
+      title: "Kuttich Selvi", image: "kuttichselvi.jpg", price: 200, pages: 40, language: "Tamil & English", age: "6+",
+      gallery: ["kuttichselvi-1.jpg", "kuttichselvi-2.jpg", "kuttichselvi-3.0.jpg", "kuttichselvi-5.jpg"],
+    },
+    {
+      title: "Kuttich Selviyin Kanavu", image: "kuttichselvi-kanavu.jpg", price: 200, pages: 40, language: "Tamil & English", age: "6+",
+      gallery: ["kuttichselvi-kanavu-1.jpg", "kuttichselvi-kanavu-2.jpg", "kuttichselvi-kanavu-3.0.jpg", "kuttichselvi-kanavu-6.jpg"],
+    },
+    {
+      title: "Muthu mama katruthantha ragasiyam", image: "muthumama.jpg", price: 250, pages: 52, language: "Tamil & English", age: "6+",
+      gallery: ["muthumama-1.jpg", "muthumama-2.jpg", "muthumama-3.0.jpg", "muthumama-5.jpg"],
+    },
     { title: "Coming Soon...", image: "red-book.jpg", price: 0, pages: 0, language: "Tamil & English", age: "6+", comingSoon: true },
   ];
 
-  // Products — add as many as you like, the carousel scrolls
+  // Products — add as many as you like
+  // dimensions = size lines on the photo (replace 8 in / 6 in with the real calendar size)
   const products = [
-    { name: "2027 Rose Calendar", image: "rose-calendar.png", price: 250 },
-    { name: "2027 Yellow Calendar", image: "yellow-calendar.png", price: 250 },
-    { name: "2027 Blue Calendar", image: "blue-calendar.png", price: 250 },
-    { name: "2027 Green Calendar", image: "green-calendar.png", price: 250 },
-    { name: "Rose Badge", image: "rose-badge-1.jpg", price: 30 },
-    { name: "Yellow Badge", image: "yellow-badge.jpg", price: 30 },
-    { name: "Blue Badge", image: "blue-badge.jpg", price: 30 },
-    { name: "Green Badge", image: "green-badge.jpg", price: 30 },
+    { name: "2027 Rose Calendar", image: "rose-calendar.png", price: 250, dimensions: { width: "8 in", height: "6 in" } },
+    { name: "2027 Yellow Calendar", image: "yellow-calendar.png", price: 250, dimensions: { width: "8 in", height: "6 in" } },
+    { name: "2027 Blue Calendar", image: "blue-calendar.png", price: 250, dimensions: { width: "8 in", height: "6 in" } },
+    { name: "2027 Green Calendar", image: "green-calendar.png", price: 250, dimensions: { width: "8 in", height: "6 in" } },
+    {
+      name: "Selvi Badge",
+      price: 30,
+      customizable: true,
+      defaultColor: "Rose",
+      variants: [
+        { color: "Rose", hex: "#E75A9C", image: "selvi-rose.jpg" },
+        { color: "Yellow", hex: "#F7D417", image: "selvi-yellow.jpg" },
+        { color: "Blue", hex: "#3FA9E8", image: "selvi-blue.jpg" },
+        { color: "Green", hex: "#3FA34D", image: "selvi-green.jpg" },
+      ],
+    },
+    {
+      name: "Kumaran Badge",
+      price: 30,
+      customizable: true,
+      defaultColor: "Blue",
+      variants: [
+        { color: "Rose", hex: "#E75A9C", image: "kumaran-rose.jpg" },
+        { color: "Yellow", hex: "#F7D417", image: "kumaran-yellow.jpg" },
+        { color: "Blue", hex: "#3FA9E8", image: "kumaran-blue.jpg" },
+        { color: "Green", hex: "#3FA34D", image: "kumaran-green.jpg" },
+      ],
+    },
+    {
+      name: "Mani Badge",
+      price: 30,
+      customizable: true,
+      defaultColor: "Green",
+      variants: [
+        { color: "Rose", hex: "#E75A9C", image: "mani-rose.jpg" },
+        { color: "Yellow", hex: "#F7D417", image: "mani-yellow.jpg" },
+        { color: "Blue", hex: "#3FA9E8", image: "mani-blue.jpg" },
+        { color: "Green", hex: "#3FA34D", image: "mani-green.jpg" },
+      ],
+    },
+    {
+      name: "Ishu Badge",
+      price: 30,
+      customizable: true,
+      defaultColor: "Yellow",
+      variants: [
+        { color: "Rose", hex: "#E75A9C", image: "ishu-rose.jpg" },
+        { color: "Yellow", hex: "#F7D417", image: "ishu-yellow.jpg" },
+        { color: "Blue", hex: "#3FA9E8", image: "ishu-blue.jpg" },
+        { color: "Green", hex: "#3FA34D", image: "ishu-green.jpg" },
+      ],
+    },
   ];
 
   return (
@@ -33,7 +88,7 @@ export default function HomePage() {
       {/* Tree banner */}
       <div className="relative w-full aspect-[4/3] sm:aspect-[1424/567]">
         <Image
-          src="/assets/tree.jpg"
+          src="/assets/tree-1.jpg"
           fill
           sizes="100vw"
           quality={90}
@@ -53,16 +108,27 @@ export default function HomePage() {
         </p>
       </div>
 
+      {/* Brand heading */}
+      <div className="mt-10 px-4 text-center text-dark-slatgray">
+        <span className="inline-block -rotate-2 rounded-full bg-green-yellow px-3 py-0.5 text-xs sm:text-sm font-bold">
+          📚 Tamil Children&apos;s Book Publisher
+        </span>
+        <h1 className="mt-3 text-4xl sm:text-6xl font-extrabold tracking-wide text-[#75bdb4] [text-shadow:3px_3px_0_#0D3A34]">
+          Vaandu Books
+        </h1>
+        <p className="mt-2 text-sm sm:text-lg font-medium">
+          Picture books in Tamil &amp; English for little readers
+        </p>
+      </div>
+
       {/* Theater screen + slider */}
-      <div className="relative w-full mx-auto sm:max-w-225 mt-10">
-        {/* <label className="absolute sm:left-118.75 left-45 whitespace-nowrap -translate-x-1/2 -top-4 sm:-translate-x-1/2 text-2xl sm:text-6xl font-semibold text-[#75bdb4]">VAANDU BOOKS</label> */}
-        <label className="absolute whitespace-nowrap -translate-x-1/2 -top-4 left-1/2 text-2xl sm:text-6xl font-semibold text-[#75bdb4]">VAANDU BOOKS</label>
+      <div className="relative w-full mx-auto sm:max-w-225 mt-4">
         <Image
           src={theaterScreen}
           sizes="(max-width: 640px) 100vw, 900px"
           quality={90}
           className="w-full h-auto"
-          alt="screen"
+          alt="Vaandu Books picture book pages on a theater screen"
           priority
         />
         <div className="absolute top-[11%] left-[19%] w-[61%] h-[68%]">
@@ -70,14 +136,24 @@ export default function HomePage() {
         </div>
       </div>
 
+      <TrustBadges />
+
       {/* Books + Products share one cart */}
       <CartProvider>
         {/* Books */}
-        <section className="w-full max-w-6xl mx-auto px-4 my-10">
+        <section id="books" className="w-full max-w-6xl mx-auto px-4 my-10 scroll-mt-20">
           <h2 className="text-2xl md:text-3xl font-bold text-dark-slatgray text-center mb-6">Our Books</h2>
           <BookList books={books} />
         </section>
-
+        <Image
+          src="/assets/goats.jpg"
+          quality={90}
+          width={700}
+          height={90}
+          className="m-auto"
+          alt="screen"
+          priority
+        />
         <div className="mt-6">
           <h2 className="text-2xl md:text-3xl font-bold text-dark-slatgray text-center mb-2">Fun Goodies</h2>
           <p className="text-center text-sm md:text-base text-dark-slatgray mb-6">

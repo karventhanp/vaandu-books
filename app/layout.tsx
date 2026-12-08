@@ -28,6 +28,7 @@ export default function RootLayout({
         <footer className="bg-gold border-t border-neutral-200 py-8 text-center text-xs text-neutral-500">
           <div className="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row justify-between items-center gap-4">
             <p>&copy; {new Date().getFullYear()} Vaandu Books. All rights reserved.</p>
+            <p>Udyam Registered</p>
             <div className="flex gap-4">
               <Link href="/#about" className="hover:underline">About</Link>
               <Link href="/#contact" className="hover:underline">Contact</Link>

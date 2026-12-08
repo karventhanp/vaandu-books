@@ -1,38 +1,42 @@
 "use client";
 
-import ProductCard from "./ProductCard";
-import { useCart } from "./CartContext";
+import ProductCard, { type Product } from "./ProductCard";
 
-type Product = { name: string; image: string; price: number };
-
-// Grouped products box: "Gift Offers" label + products in a grid.
-// New products automatically go to a new row.
+// Grouped products box: "Gift Offers" header bar on top + products in a grid.
+// New products automatically go to a new row; the blue bar stays the same size.
 export default function ProductCarousel({ products }: { products: Product[] }) {
-  const { cart, setQty } = useCart();
-
   return (
-    <div className="flex flex-col md:flex-row rounded-2xl border-2 border-black bg-white shadow-[4px_4px_0_0_#000] overflow-hidden">
-      {/* Gift Offers label */}
-      <div className="shrink-0 bg-skyblue text-dark-slatgray flex items-center justify-center px-6 py-3 md:py-0 md:w-36 border-b-2 md:border-b-0 md:border-r-2 border-black">
-        <h3 className="text-lg md:text-2xl font-bold text-center leading-snug">
-          Gift
-          <br className="hidden md:block" /> Offers
-        </h3>
+    <div className="flex flex-col rounded-2xl border-2 border-black bg-white shadow-[4px_4px_0_0_#000] overflow-hidden">
+      {/* Gift Offers header bar */}
+      <div
+        className="bg-skyblue text-dark-slatgray flex items-center justify-between gap-3 px-4 sm:px-6 py-3 sm:py-4 border-b-2 border-black"
+        style={{
+          backgroundImage: "radial-gradient(rgba(255,255,255,0.35) 2px, transparent 2px)",
+          backgroundSize: "18px 18px",
+        }}
+      >
+        {/* Left: icon + big title */}
+        <div className="flex items-center gap-3">
+          <span className="text-3xl sm:text-5xl leading-none" aria-hidden>
+            🎁
+          </span>
+          <h3 className="text-2xl sm:text-4xl font-bold leading-tight">Gift Offers</h3>
+        </div>
+
+        {/* Right: description + count */}
+        <div className="flex items-center gap-3">
+          <p className="hidden sm:block text-sm md:text-base font-medium">Calendars, badges &amp; more</p>
+          <span className="shrink-0 rounded-full border-2 border-black bg-white px-2.5 py-0.5 text-xs sm:text-sm font-bold shadow-[2px_2px_0_0_#000]">
+            {products.length} items
+          </span>
+        </div>
       </div>
 
       {/* Products grid */}
-      <div className="flex-1 min-w-0 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 auto-rows-fr gap-2 p-3">
-        {products.map((product) => {
-          const id = `product:${product.name}`;
-          return (
-            <ProductCard
-              key={id}
-              {...product}
-              quantity={cart[id]?.qty ?? 0}
-              onChange={(qty) => setQty(id, product.name, product.price, qty)}
-            />
-          );
-        })}
+      <div className="grid grid-cols-1 sm:grid-cols-3 lg:grid-cols-4 gap-2 p-3">
+        {products.map((product) => (
+          <ProductCard key={product.name} product={product} />
+        ))}
       </div>
     </div>
   );
