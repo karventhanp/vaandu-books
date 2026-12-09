@@ -38,7 +38,9 @@ export default function ContactSection() {
             id="contact"
             className="w-full max-w-6xl mx-auto px-4 my-10 scroll-mt-20 text-center text-dark-slatgray"
         >
-            <h2 className="text-2xl md:text-3xl font-bold mb-2">Contact Us</h2>
+            <h1 className="mt-3 text-center mb-2 text-4xl sm:text-5xl font-extrabold tracking-wide text-[#75bdb4] [text-shadow:3px_3px_0_#0D3A34]">
+                Contact Us
+            </h1>
             <p className="text-base md:text-lg mb-6">We&apos;d love to hear from you! 😊</p>
 
             <div className="grid gap-4 grid-cols-2 sm:grid-cols-4">

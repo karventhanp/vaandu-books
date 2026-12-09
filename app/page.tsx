@@ -35,7 +35,7 @@ export default function HomePage() {
     { name: "2027 Green Calendar", image: "green-calendar.png", price: 250, dimensions: { width: "8 in", height: "6 in" } },
     {
       name: "Selvi Badge",
-      price: 30,
+      price: 50,
       customizable: true,
       defaultColor: "Rose",
       variants: [
@@ -47,7 +47,7 @@ export default function HomePage() {
     },
     {
       name: "Kumaran Badge",
-      price: 30,
+      price: 50,
       customizable: true,
       defaultColor: "Blue",
       variants: [
@@ -59,7 +59,7 @@ export default function HomePage() {
     },
     {
       name: "Mani Badge",
-      price: 30,
+      price: 50,
       customizable: true,
       defaultColor: "Green",
       variants: [
@@ -71,7 +71,7 @@ export default function HomePage() {
     },
     {
       name: "Ishu Badge",
-      price: 30,
+      price: 50,
       customizable: true,
       defaultColor: "Yellow",
       variants: [
@@ -81,6 +81,7 @@ export default function HomePage() {
         { color: "Green", hex: "#3FA34D", image: "ishu-green.jpg" },
       ],
     },
+    { name: "Sketch note, off white paper, 120 GSM , A5 size", image: "red-book.jpg", price: 100 },
   ];
 
   return (
@@ -142,7 +143,9 @@ export default function HomePage() {
       <CartProvider>
         {/* Books */}
         <section id="books" className="w-full max-w-6xl mx-auto px-4 my-10 scroll-mt-20">
-          <h2 className="text-2xl md:text-3xl font-bold text-dark-slatgray text-center mb-6">Our Books</h2>
+          <h1 className="mt-3 text-center mb-6 text-4xl sm:text-6xl font-extrabold tracking-wide text-[#75bdb4] [text-shadow:3px_3px_0_#0D3A34]">
+            Our Books
+          </h1>
           <BookList books={books} />
         </section>
         <Image
@@ -155,7 +158,9 @@ export default function HomePage() {
           priority
         />
         <div className="mt-6">
-          <h2 className="text-2xl md:text-3xl font-bold text-dark-slatgray text-center mb-2">Fun Goodies</h2>
+          <h1 className="mt-3 text-center mb-2 text-4xl sm:text-6xl font-extrabold tracking-wide text-[#75bdb4] [text-shadow:3px_3px_0_#0D3A34]">
+            Fun Goodies
+          </h1>
           <p className="text-center text-sm md:text-base text-dark-slatgray mb-6">
             Badges, notebooks, T-shirts and more for little readers! 🎁
           </p>
@@ -203,7 +208,9 @@ export default function HomePage() {
 
       {/* Privacy */}
       <section id="privacy" className="w-full max-w-6xl mx-auto px-4 my-10 scroll-mt-20 text-dark-slatgray">
-        <h2 className="text-2xl md:text-3xl font-bold text-center mb-4">Privacy Policy</h2>
+        <h1 className="mt-3 text-center mb-4 text-4xl sm:text-5xl font-extrabold tracking-wide text-[#75bdb4] [text-shadow:3px_3px_0_#0D3A34]">
+          Privacy Policy
+        </h1>
         <ul className="max-w-3xl mx-auto space-y-2 text-sm md:text-base list-disc pl-5">
           <li>This website does not collect any personal details. No sign-up, no forms, no payments here.</li>
           <li>Orders happen on WhatsApp. The details you share there (name, phone, address) are used only to deliver your order.</li>
