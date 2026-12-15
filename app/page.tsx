@@ -8,6 +8,7 @@ import ProductCarousel from "@/components/ProductCarousel";
 import OrderBar from "@/components/OrderBar";
 import ShowcaseSlider from "@/components/ShowcaseSlider";
 import TrustBadges from "@/components/TrustBadges";
+import Link from "next/link";
 
 export default function HomePage() {
   const books = [
@@ -81,7 +82,7 @@ export default function HomePage() {
         { color: "Green", hex: "#3FA34D", image: "ishu-green.jpg" },
       ],
     },
-    { name: "Sketch note, off white paper, 120 GSM , A5 size", image: "red-book.jpg", price: 100 },
+    { name: "Sketch note, off white paper, 120 GSM , A5 size", image: "note-post-1.jpeg", price: 100 },
   ];
 
   return (
@@ -181,6 +182,17 @@ export default function HomePage() {
         <OrderBar />
       </CartProvider>
 
+      {/* Track order */}
+      <section className="w-full max-w-6xl mx-auto px-4 my-6 text-center text-dark-slatgray">
+        <p className="text-sm md:text-base font-medium">Already ordered? 📦</p>
+        <Link
+          href="/track"
+          className="mt-2 inline-block rounded-full border-2 border-black bg-green-yellow px-5 py-2 font-semibold shadow-[3px_3px_0_0_#000] hover:brightness-110 transition"
+        >
+          Track your order
+        </Link>
+      </section>
+
       {/* About */}
       <section
         id="about"
@@ -208,16 +220,25 @@ export default function HomePage() {
 
       {/* Privacy */}
       <section id="privacy" className="w-full max-w-6xl mx-auto px-4 my-10 scroll-mt-20 text-dark-slatgray">
-        <h1 className="mt-3 text-center mb-4 text-4xl sm:text-5xl font-extrabold tracking-wide text-[#75bdb4] [text-shadow:3px_3px_0_#0D3A34]">
+        <h1 className="text-center mb-4 text-4xl sm:text-5xl font-extrabold tracking-wide text-[#75bdb4] [text-shadow:3px_3px_0_#0D3A34]">
           Privacy Policy
         </h1>
         <ul className="max-w-3xl mx-auto space-y-2 text-sm md:text-base list-disc pl-5">
-          <li>This website does not collect any personal details. No sign-up, no forms, no payments here.</li>
-          <li>Orders happen on WhatsApp. The details you share there (name, phone, address) are used only to deliver your order.</li>
-          <li>We never sell or share your details with anyone except our delivery partner.</li>
+          <li>You can order online or on WhatsApp. When you order, we collect your name, phone number, address and pincode only to deliver your order.</li>
+          <li>Online payments are handled securely by Razorpay. We never see or store your card, UPI or bank details.</li>
+          <li>We share your name, phone and address only with our delivery partner so they can deliver your order.</li>
+          <li>We never sell your details to anyone.</li>
           <li>Questions? Message us on WhatsApp anytime.</li>
         </ul>
       </section>
+
+      {/* Policy links */}
+      <nav className="w-full max-w-6xl mx-auto px-4 pb-24 pt-4 flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm text-dark-slatgray">
+        <a href="/terms" className="underline">Terms & Conditions</a>
+        <a href="/refund-policy" className="underline">Refund Policy</a>
+        <a href="/shipping-policy" className="underline">Shipping Policy</a>
+        <a href="/track" className="underline">Track Order</a>
+      </nav>
     </div>
   );
 }

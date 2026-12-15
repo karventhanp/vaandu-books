@@ -28,6 +28,8 @@ const items = [
   { src: "/assets/kumaran-blue.jpg", name: "Kumaran Badge" },
   { src: "/assets/mani-blue.jpg", name: "Mani Badge" },
   { src: "/assets/ishu-blue.jpg", name: "Ishu Badge" },
+
+  { src: "/assets/note-post-2.jpeg", name: "Sketch note" },
 ];
 
 // Marquee: the list is shown twice so the loop has no gap.
