@@ -30,10 +30,10 @@ export default function HomePage() {
   // Products — add as many as you like
   // dimensions = size lines on the photo (replace 8 in / 6 in with the real calendar size)
   const products = [
-    { name: "2027 Rose Calendar", image: "rose-calendar.png", price: 250, dimensions: { width: "8 in", height: "6 in" } },
-    { name: "2027 Yellow Calendar", image: "yellow-calendar.png", price: 250, dimensions: { width: "8 in", height: "6 in" } },
-    { name: "2027 Blue Calendar", image: "blue-calendar.png", price: 250, dimensions: { width: "8 in", height: "6 in" } },
-    { name: "2027 Green Calendar", image: "green-calendar.png", price: 250, dimensions: { width: "8 in", height: "6 in" } },
+    { name: "2027 Rose Calendar", image: "rose-calendar.png", price: 200, dimensions: { width: "8 in", height: "6 in" } },
+    { name: "2027 Yellow Calendar", image: "yellow-calendar.png", price: 200, dimensions: { width: "8 in", height: "6 in" } },
+    { name: "2027 Blue Calendar", image: "blue-calendar.png", price: 200, dimensions: { width: "8 in", height: "6 in" } },
+    { name: "2027 Green Calendar", image: "green-calendar.png", price: 200, dimensions: { width: "8 in", height: "6 in" } },
     {
       name: "Selvi Badge 58mm",
       price: 99,
@@ -117,7 +117,7 @@ export default function HomePage() {
       {/* Theater screen + slider */}
       <div className="relative w-full mx-auto sm:max-w-225 mt-30">
         {/* Brand heading */}
-        <div className="absolute -top-28 sm:-top-20 sm:left-52 px-4 text-center text-dark-slatgray">
+        <div className="absolute inset-x-0 -top-28 sm:-top-20 px-4 text-center text-dark-slatgray">
           <span className="inline-block -rotate-2 rounded-full bg-green-yellow px-3 py-0.5 text-xs sm:text-sm font-bold">
             📚 Tamil Children&apos;s Book Publisher
           </span>
