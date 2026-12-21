@@ -18,10 +18,11 @@ export type Product = {
   defaultColor?: string; // colour shown first, e.g. "Blue"
   customizable?: boolean; // shows "Name customisable" + a name box
   dimensions?: { width?: string; height?: string }; // size lines on the photo
+  namePlaceholder?: string; // text inside the name box, e.g. "Pet's name (optional)"
 };
 
 export default function ProductCard({ product }: { product: Product }) {
-  const { name, price, image, variants, defaultColor, customizable, dimensions } = product;
+  const { name, price, image, variants, defaultColor, customizable, namePlaceholder, dimensions } = product;
   const { cart, setQty } = useCart();
   const [active, setActive] = useState(() => {
     const i = variants?.findIndex((v) => v.color === defaultColor) ?? -1;
@@ -54,9 +55,8 @@ export default function ProductCard({ product }: { product: Product }) {
 
   return (
     <div
-      className={`h-full flex flex-col items-center bg-white rounded-2xl text-dark-slatgray p-4 hover:-translate-y-1 transition-transform ${
-        selected ? "border-green-600 shadow-[4px_4px_0_0_#16a34a]" : ""
-      }`}
+      className={`h-full flex flex-col items-center bg-white rounded-2xl text-dark-slatgray p-4 hover:-translate-y-1 transition-transform ${selected ? "border-green-600 shadow-[4px_4px_0_0_#16a34a]" : ""
+        }`}
     >
       {/* Photo (+ optional measurement lines) */}
       <div className="w-full aspect-square relative mb-3">
@@ -128,9 +128,8 @@ export default function ProductCard({ product }: { product: Product }) {
                   aria-label={`${v.color}${inCart ? " (selected in order)" : ""}`}
                   aria-pressed={i === active}
                   title={v.color}
-                  className={`relative h-7 w-7 rounded-full border-2 border-black transition-transform hover:scale-110 ${
-                    i === active ? "ring-2 ring-offset-2 ring-dark-slatgray scale-110" : ""
-                  }`}
+                  className={`relative h-7 w-7 rounded-full border-2 border-black transition-transform hover:scale-110 ${i === active ? "ring-2 ring-offset-2 ring-dark-slatgray scale-110" : ""
+                    }`}
                   style={{ backgroundColor: v.hex }}
                 >
                   {inCart && (
@@ -156,7 +155,7 @@ export default function ProductCard({ product }: { product: Product }) {
             value={customName}
             onChange={(e) => changeName(e.target.value)}
             maxLength={15}
-            placeholder="Child's name (optional)"
+            placeholder={namePlaceholder ?? "Child's name (optional)"}
             aria-label="Name to print on the badge"
             className="w-full rounded-full border-2 border-black px-3 py-1.5 text-sm text-center outline-none focus:border-tomato"
           />

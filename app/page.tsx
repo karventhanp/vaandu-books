@@ -35,54 +35,56 @@ export default function HomePage() {
     { name: "2027 Blue Calendar", image: "blue-calendar.png", price: 250, dimensions: { width: "8 in", height: "6 in" } },
     { name: "2027 Green Calendar", image: "green-calendar.png", price: 250, dimensions: { width: "8 in", height: "6 in" } },
     {
-      name: "Selvi Badge",
-      price: 50,
+      name: "Selvi Badge 58mm",
+      price: 99,
       customizable: true,
       defaultColor: "Rose",
       variants: [
-        { color: "Rose", hex: "#E75A9C", image: "selvi-rose.jpg" },
-        { color: "Yellow", hex: "#F7D417", image: "selvi-yellow.jpg" },
-        { color: "Blue", hex: "#3FA9E8", image: "selvi-blue.jpg" },
-        { color: "Green", hex: "#3FA34D", image: "selvi-green.jpg" },
+        { color: "Rose", hex: "#E75A9C", image: "selvi-rose-1.jpg" },
+        { color: "Yellow", hex: "#F7D417", image: "selvi-yellow-1.jpg" },
+        { color: "Blue", hex: "#3FA9E8", image: "selvi-blue-1.jpg" },
+        { color: "Green", hex: "#3FA34D", image: "selvi-green-1.jpg" },
       ],
     },
     {
-      name: "Kumaran Badge",
-      price: 50,
+      name: "Kumaran Badge 58mm",
+      price: 99,
       customizable: true,
       defaultColor: "Blue",
       variants: [
-        { color: "Rose", hex: "#E75A9C", image: "kumaran-rose.jpg" },
-        { color: "Yellow", hex: "#F7D417", image: "kumaran-yellow.jpg" },
-        { color: "Blue", hex: "#3FA9E8", image: "kumaran-blue.jpg" },
-        { color: "Green", hex: "#3FA34D", image: "kumaran-green.jpg" },
+        { color: "Rose", hex: "#E75A9C", image: "kumaran-rose-1.jpg" },
+        { color: "Yellow", hex: "#F7D417", image: "kumaran-yellow-1.jpg" },
+        { color: "Blue", hex: "#3FA9E8", image: "kumaran-blue-1.jpg" },
+        { color: "Green", hex: "#3FA34D", image: "kumaran-green-1.jpg" },
       ],
     },
     {
-      name: "Mani Badge",
-      price: 50,
+      name: "Mani Badge 58mm",
+      price: 99,
       customizable: true,
+      namePlaceholder: "Pet's name (optional)",
       defaultColor: "Green",
       variants: [
-        { color: "Rose", hex: "#E75A9C", image: "mani-rose.jpg" },
-        { color: "Yellow", hex: "#F7D417", image: "mani-yellow.jpg" },
-        { color: "Blue", hex: "#3FA9E8", image: "mani-blue.jpg" },
-        { color: "Green", hex: "#3FA34D", image: "mani-green.jpg" },
+        { color: "Rose", hex: "#E75A9C", image: "mani-rose-1.jpg" },
+        { color: "Yellow", hex: "#F7D417", image: "mani-yellow-1.jpg" },
+        { color: "Blue", hex: "#3FA9E8", image: "mani-blue-1.jpg" },
+        { color: "Green", hex: "#3FA34D", image: "mani-green-1.jpg" },
       ],
     },
     {
-      name: "Ishu Badge",
-      price: 50,
+      name: "Ishu Badge 58mm",
+      price: 99,
       customizable: true,
+      namePlaceholder: "Nickname (optional)",
       defaultColor: "Yellow",
       variants: [
-        { color: "Rose", hex: "#E75A9C", image: "ishu-rose.jpg" },
-        { color: "Yellow", hex: "#F7D417", image: "ishu-yellow.jpg" },
-        { color: "Blue", hex: "#3FA9E8", image: "ishu-blue.jpg" },
-        { color: "Green", hex: "#3FA34D", image: "ishu-green.jpg" },
+        { color: "Rose", hex: "#E75A9C", image: "ishu-rose-1.jpg" },
+        { color: "Yellow", hex: "#F7D417", image: "ishu-yellow-1.jpg" },
+        { color: "Blue", hex: "#3FA9E8", image: "ishu-blue-1.jpg" },
+        { color: "Green", hex: "#3FA34D", image: "ishu-green-1.jpg" },
       ],
     },
-    { name: "Sketch note, off white paper, 120 GSM , A5 size", image: "note-post-1.jpeg", price: 100 },
+    { name: "Sketch note, off white, 120 GSM , A5, 40 pages", image: "single-notepad.png", price: 120 },
   ];
 
   return (
@@ -110,21 +112,22 @@ export default function HomePage() {
         </p>
       </div>
 
-      {/* Brand heading */}
-      <div className="mt-10 px-4 text-center text-dark-slatgray">
-        <span className="inline-block -rotate-2 rounded-full bg-green-yellow px-3 py-0.5 text-xs sm:text-sm font-bold">
-          📚 Tamil Children&apos;s Book Publisher
-        </span>
-        <h1 className="mt-3 text-4xl sm:text-6xl font-extrabold tracking-wide text-[#75bdb4] [text-shadow:3px_3px_0_#0D3A34]">
-          Vaandu Books
-        </h1>
-        <p className="mt-2 text-sm sm:text-lg font-medium">
-          Picture books in Tamil &amp; English for little readers
-        </p>
-      </div>
+
 
       {/* Theater screen + slider */}
-      <div className="relative w-full mx-auto sm:max-w-225 mt-4">
+      <div className="relative w-full mx-auto sm:max-w-225 mt-30">
+        {/* Brand heading */}
+        <div className="absolute -top-28 sm:-top-20 sm:left-52 px-4 text-center text-dark-slatgray">
+          <span className="inline-block -rotate-2 rounded-full bg-green-yellow px-3 py-0.5 text-xs sm:text-sm font-bold">
+            📚 Tamil Children&apos;s Book Publisher
+          </span>
+          <h1 className="mt-3 text-4xl sm:text-6xl font-extrabold tracking-wide text-[#75bdb4] [text-shadow:3px_3px_0_#0D3A34]">
+            Vaandu Books
+          </h1>
+          <p className="mt-2 text-sm sm:text-lg font-medium">
+            Picture books in Tamil &amp; English for little readers
+          </p>
+        </div>
         <Image
           src={theaterScreen}
           sizes="(max-width: 640px) 100vw, 900px"
@@ -150,7 +153,7 @@ export default function HomePage() {
           <BookList books={books} />
         </section>
         <Image
-          src="/assets/goats.jpg"
+          src="/assets/goats-1.jpg"
           quality={90}
           width={700}
           height={90}
@@ -158,7 +161,7 @@ export default function HomePage() {
           alt="screen"
           priority
         />
-        <div className="mt-6">
+        <div>
           <h1 className="mt-3 text-center mb-2 text-4xl sm:text-6xl font-extrabold tracking-wide text-[#75bdb4] [text-shadow:3px_3px_0_#0D3A34]">
             Fun Goodies
           </h1>
@@ -181,17 +184,6 @@ export default function HomePage() {
         {/* One WhatsApp order bar for everything */}
         <OrderBar />
       </CartProvider>
-
-      {/* Track order */}
-      <section className="w-full max-w-6xl mx-auto px-4 my-6 text-center text-dark-slatgray">
-        <p className="text-sm md:text-base font-medium">Already ordered? 📦</p>
-        <Link
-          href="/track"
-          className="mt-2 inline-block rounded-full border-2 border-black bg-green-yellow px-5 py-2 font-semibold shadow-[3px_3px_0_0_#000] hover:brightness-110 transition"
-        >
-          Track your order
-        </Link>
-      </section>
 
       {/* About */}
       <section
@@ -223,21 +215,30 @@ export default function HomePage() {
         <h1 className="text-center mb-4 text-4xl sm:text-5xl font-extrabold tracking-wide text-[#75bdb4] [text-shadow:3px_3px_0_#0D3A34]">
           Privacy Policy
         </h1>
-        <ul className="max-w-3xl mx-auto space-y-2 text-sm md:text-base list-disc pl-5">
-          <li>You can order online or on WhatsApp. When you order, we collect your name, phone number, address and pincode only to deliver your order.</li>
-          <li>Online payments are handled securely by Razorpay. We never see or store your card, UPI or bank details.</li>
-          <li>We share your name, phone and address only with our delivery partner so they can deliver your order.</li>
-          <li>We never sell your details to anyone.</li>
-          <li>Questions? Message us on WhatsApp anytime.</li>
-        </ul>
+        <div className="flex flex-col-reverse md:flex-row items-center justify-center gap-3 max-w-4xl mx-auto">
+          <ul className="max-w-md space-y-2 text-sm md:text-base list-disc pl-5">
+            <li>You can order online or on WhatsApp. When you order, we collect your name, phone number, address and pincode only to deliver your order.</li>
+            <li>Online payments are handled securely by Razorpay. We never see or store your card, UPI or bank details.</li>
+            <li>We share your name, phone and address only with our delivery partner so they can deliver your order.</li>
+            <li>We never sell your details to anyone.</li>
+            <li>Questions? Message us on WhatsApp anytime.</li>
+          </ul>
+          <Image
+            src="/assets/hen.jpg"
+            width={400}
+            height={567}
+            sizes="(max-width: 768px) 80vw, 320px"
+            className="w-50 md:w-72 h-auto shrink-0"
+            alt="Vaandu Books illustration"
+          />
+        </div>
       </section>
 
       {/* Policy links */}
-      <nav className="w-full max-w-6xl mx-auto px-4 pb-24 pt-4 flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm text-dark-slatgray">
+      <nav className="w-full max-w-6xl mx-auto px-4 pb-2 pt-4 flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm text-dark-slatgray">
         <a href="/terms" className="underline">Terms & Conditions</a>
         <a href="/refund-policy" className="underline">Refund Policy</a>
         <a href="/shipping-policy" className="underline">Shipping Policy</a>
-        <a href="/track" className="underline">Track Order</a>
       </nav>
     </div>
   );

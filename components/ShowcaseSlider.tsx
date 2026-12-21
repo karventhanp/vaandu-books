@@ -3,33 +3,39 @@ import Image from "next/image";
 const items = [
   // Rose
   { src: "/assets/rose-calendar.png", name: "2027 Rose Calendar" },
-  { src: "/assets/selvi-rose.jpg", name: "Selvi Badge" },
-  { src: "/assets/kumaran-rose.jpg", name: "Kumaran Badge" },
-  { src: "/assets/mani-rose.jpg", name: "Mani Badge" },
-  { src: "/assets/ishu-rose.jpg", name: "Ishu Badge" },
+  { src: "/assets/selvi-rose-1.jpg", name: "Selvi Badge" },
+  { src: "/assets/kumaran-rose-1.jpg", name: "Kumaran Badge" },
+  { src: "/assets/mani-rose-1.jpg", name: "Mani Badge" },
+  { src: "/assets/ishu-rose-1.jpg", name: "Ishu Badge" },
+  { src: "/assets/notepad.png", name: "Sketchnote" },
 
   // Yellow
   { src: "/assets/yellow-calendar.png", name: "2027 Yellow Calendar" },
-  { src: "/assets/selvi-yellow.jpg", name: "Selvi Badge" },
-  { src: "/assets/kumaran-yellow.jpg", name: "Kumaran Badge" },
-  { src: "/assets/mani-yellow.jpg", name: "Mani Badge" },
-  { src: "/assets/ishu-yellow.jpg", name: "Ishu Badge" },
+  { src: "/assets/selvi-yellow-1.jpg", name: "Selvi Badge" },
+  { src: "/assets/kumaran-yellow-1.jpg", name: "Kumaran Badge" },
+  { src: "/assets/mani-yellow-1.jpg", name: "Mani Badge" },
+  { src: "/assets/ishu-yellow-1.jpg", name: "Ishu Badge" },
+  { src: "/assets/notepad-1.png", name: "Sketchnote" },
+
 
   // Green
   { src: "/assets/green-calendar.png", name: "2027 Green Calendar" },
-  { src: "/assets/selvi-green.jpg", name: "Selvi Badge" },
-  { src: "/assets/kumaran-green.jpg", name: "Kumaran Badge" },
-  { src: "/assets/mani-green.jpg", name: "Mani Badge" },
-  { src: "/assets/ishu-green.jpg", name: "Ishu Badge" },
+  { src: "/assets/selvi-green-1.jpg", name: "Selvi Badge" },
+  { src: "/assets/kumaran-green-1.jpg", name: "Kumaran Badge" },
+  { src: "/assets/mani-green-1.jpg", name: "Mani Badge" },
+  { src: "/assets/ishu-green-1.jpg", name: "Ishu Badge" },
+  { src: "/assets/notepad.png", name: "Sketchnote" },
+
 
   // Blue
   { src: "/assets/blue-calendar.png", name: "2027 Blue Calendar" },
-  { src: "/assets/selvi-blue.jpg", name: "Selvi Badge" },
-  { src: "/assets/kumaran-blue.jpg", name: "Kumaran Badge" },
-  { src: "/assets/mani-blue.jpg", name: "Mani Badge" },
-  { src: "/assets/ishu-blue.jpg", name: "Ishu Badge" },
+  { src: "/assets/selvi-blue-1.jpg", name: "Selvi Badge" },
+  { src: "/assets/kumaran-blue-1.jpg", name: "Kumaran Badge" },
+  { src: "/assets/mani-blue-1.jpg", name: "Mani Badge" },
+  { src: "/assets/ishu-blue-1.jpg", name: "Ishu Badge" },
+  { src: "/assets/notepad-1.png", name: "Sketchnote" },
 
-  { src: "/assets/note-post-2.jpeg", name: "Sketch note" },
+
 ];
 
 // Marquee: the list is shown twice so the loop has no gap.

@@ -7,11 +7,11 @@ export const PRICES: Record<string, number> = {
   "2027 Yellow Calendar": 250,
   "2027 Blue Calendar": 250,
   "2027 Green Calendar": 250,
-  "Selvi Badge": 50,
-  "Kumaran Badge": 50,
-  "Mani Badge": 50,
-  "Ishu Badge": 50,
-  "Sketch note, off white paper, 120 GSM , A5 size": 100,
+  "Selvi Badge": 99,
+ "Kumaran Badge": 99,
+  "Mani Badge": 99,
+  "Ishu Badge": 99,
+  "Sketch note": 120,
 };
 
 // Which products are books
